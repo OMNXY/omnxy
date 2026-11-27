@@ -1,105 +1,143 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OMNXY - All The World In One Place</title>
+<title>OMNXY 2200 | عالمك الافتراضي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
-body{background:#050510;color:#fff}
-a{text-decoration:none;color:#fff}
-header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#0a0a1f;position:sticky;top:0;z-index:10}
-.logo{font-size:24px;font-weight:900;letter-spacing:2px}
-.logo span{color:#a855f7}
-nav{display:none}
-@media(min-width:700px){nav{display:flex;gap:18px;font-size:13px;color:#ccc}}
-.btn-blue{background:#2563eb;padding:9px 16px;border-radius:20px;font-weight:bold;font-size:13px}
-.hero{text-align:center;padding:50px 16px 30px;background:radial-gradient(circle at 50% 0%,#4c1d95 0%,#1e1b4b 45%,#050510 100%)}
-.hero h1{font-size:52px;font-weight:900;letter-spacing:6px;background:linear-gradient(90deg,#818cf8,#c084fc,#f472b6);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero .tag{font-size:12px;letter-spacing:3px;color:#ddd;margin:6px 0 14px}
-.hero p{color:#c7c7e0;font-size:14px;line-height:1.6;max-width:600px;margin:0 auto}
-.hero-btns{margin-top:20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.btn-purple{background:#7c3aed;padding:12px 22px;border-radius:25px;font-weight:bold;font-size:14px}
-.btn-dark{background:#111827;border:1px solid #333;padding:12px 22px;border-radius:25px;font-size:14px}
-.search{max-width:600px;margin:22px auto 0;background:#111827;border:1px solid #333;border-radius:30px;padding:10px 16px;display:flex;align-items:center;gap:8px}
-.search input{flex:1;background:transparent;border:0;outline:0;color:#fff;font-size:14px}
-.search span{font-size:13px;color:#999}
-section{padding:30px 16px;max-width:1000px;margin:auto}
-section h2{text-align:center;font-size:24px}
-section p.sub{text-align:center;color:#999;font-size:13px;margin:8px 0 20px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr 1fr}}
-.card{background:#0f0f22;border:1px solid #222244;border-radius:16px;padding:18px 12px;text-align:center;transition:0.2s}
-.card:hover{border-color:#7c3aed;transform:translateY(-3px)}
-.icon{width:52px;height:52px;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:26px}
-.c1{background:#312e81}.c2{background:#0e7490}.c3{background:#14532d}.c4{background:#7c2d12}.c5{background:#831843}.c6{background:#1e40af}.c7{background:#9f1239}.c8{background:#713f12}
-.card h3{font-size:14px;margin-bottom:8px}
-.socials{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
-.socials b{font-size:10px;background:#1f1f3a;padding:4px 7px;border-radius:10px;color:#bbb}
-.stats{display:flex;justify-content:space-around;background:linear-gradient(90deg,#1e1b4b,#312e81);border-radius:16px;padding:20px 10px;margin-top:10px;text-align:center}
-.stats b{font-size:22px;display:block}
-.stats span{font-size:11px;color:#bbb}
-.services{margin-top:20px}
-.service{background:#0f0f22;border:1px solid #222244;border-radius:16px;padding:16px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
-.service p{font-size:12px;color:#aaa;margin-top:4px}
-.price{color:#a78bfa;font-weight:900}
-.contact{text-align:center}
-.contact a{display:block;background:#fff;color:#000;padding:15px;border-radius:14px;font-weight:900;margin:10px 0}
-.contact a.wa{background:#25D366;color:#fff}
-footer{text-align:center;color:#666;font-size:12px;padding:20px;line-height:1.7}
+*{box-sizing:border-box}body{margin:0;font-family:Cairo,sans-serif;background:#050816;color:#fff;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.top{position:sticky;top:0;z-index:99;background:rgba(5,8,22,.85);backdrop-filter:blur(15px);border-bottom:1px solid #ffffff22;padding:12px 0}
+.wrap{width:min(1200px,calc(100% - 32px));margin:auto}
+.nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-size:26px;font-weight:900;letter-spacing:1px}.logo b{color:#00e5ff}.logo i{color:#ff3ea5;font-style:normal}
+.nav a{font-size:13px;font-weight:700;opacity:.85}.nav a:hover{color:#00e5ff}
+.btn{background:linear-gradient(90deg,#00e5ff,#ff3ea5);color:#000;border:0;padding:11px 20px;border-radius:99px;font-weight:900;font-family:inherit;cursor:pointer}
+.hero{padding:45px 0 20px;text-align:center}
+.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.3;margin:10px 0}
+.hero h1 span{background:linear-gradient(90deg,#00e5ff,#ff3ea5,#ffd600);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#cbd5ff;max-width:700px;margin:auto;line-height:2}
+.glass{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:22px;padding:22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.grid{grid-template-columns:1fr}}
+.card{background:#0d1330;border:1px solid #ffffff18;border-radius:20px;overflow:hidden}
+.card img{width:100%;height:170px;object-fit:cover}
+.card div{padding:15px}.card h3{margin:0 0 6px;font-size:17px}.card p{font-size:12px;color:#aab4d8;line-height:1.9;margin:0}
+.sec{padding:35px 0}.sec h2{font-size:28px;margin:0 0 5px}.sec small{color:#8ea0d6}
+.pill{display:inline-block;background:#ffffff14;border:1px solid #ffffff22;padding:6px 13px;border-radius:99px;font-size:12px;margin:3px}
+input,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #ffffff25;background:#0a0f28;color:#fff;font-family:inherit;margin-bottom:10px}
+.stock{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #ffffff14;font-weight:800}.up{color:#00ff9d}.down{color:#ff4d6d}
+.feed{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.feed{grid-template-columns:1fr}}
+.post{background:#fff;color:#111;border-radius:18px;padding:16px}.post b{font-size:15px}.post p{font-size:13px;line-height:1.8;color:#444}
+footer{text-align:center;padding:30px;color:#8892b8;font-size:12px}
+.ai-box{display:flex;gap:10px}.ai-box input{margin:0}
+.chat{height:180px;overflow:auto;background:#02040f;border-radius:14px;padding:14px;margin-bottom:12px;font-size:13px;line-height:2}
 </style>
 </head>
 <body>
+<div class="top"><div class="wrap nav">
+<a class="logo" href="#">OMN<b>X</b>Y <i>2200</i></a>
+<a href="#ai">🤖 الذكاء الاصطناعي</a><a href="#social">🌐 سوشيال</a><a href="#news">📰 الصحيفة</a><a href="#cinema">🎬 سينما</a><a href="#stock">📈 البورصة</a><a href="#shop">🛒 المتجر</a>
+<a href="#shop" class="btn" style="margin-right:auto">دخول العالم الافتراضي</a>
+</div></div>
 
-<header>
-<div class="logo">O<span>MNXY</span></div>
-<nav><a href="#">Home</a><a href="#cat">Categories</a><a href="#services">Services</a><a href="#">About</a><a href="#contact">Contact</a></nav>
-<a class="btn-blue" href="#contact">Request Service</a>
-</header>
-
-<div class="hero">
-<h1>OMNXY</h1>
-<div class="tag">— ALL THE WORLD IN ONE PLACE —</div>
-<p>Your unified global media hub for news, AI, business, education, music, kids, relationships, and advertising. Stay informed, inspired, and connected across all platforms.</p>
-<div class="hero-btns"><a class="btn-purple" href="#cat">Explore Now ↗</a><a class="btn-dark" href="#services">Learn More</a></div>
-<div class="search"><span>🔍</span><input placeholder="Search topics, videos, media..."><span>Search</span></div>
+<div class="wrap hero">
+<div class="pill">✨ سنة 2200 • البشر + الذكاء الاصطناعي + الأرواح</div>
+<h1>أهلا بيك في <span>عالم OMNXY الافتراضي</span><br>كمبيوتر العالم كله في مكان واحد</h1>
+<p>سوشيال ميديا، أخبار، أفلام، مسلسلات، كرتون، متاجر، بورصة، منوعات، وذكاء اصطناعي عايش معاك... ده مش موقع، ده حياة تانية في المستقبل.</p>
+<br><button class="btn" onclick="document.getElementById('ai').scrollIntoView({behavior:'smooth'})">ابدأ الرحلة في 2200 🚀</button>
 </div>
 
-<section id="cat">
-<h2>Explore Categories</h2>
-<p class="sub">Discover content across our 8 core categories — follow us on your favorite platforms</p>
-<div class="grid">
-<div class="card"><div class="icon c1">🌍</div><h3>World News</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
-<div class="card"><div class="icon c2">🤖</div><h3>AI</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
-<div class="card"><div class="icon c3">💼</div><h3>Business & Marketing</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
-<div class="card"><div class="icon c4">📚</div><h3>Education</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
-<div class="card"><div class="icon c5">🎵</div><h3>Music</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
-<div class="card"><div class="icon c6">👶</div><h3>Kids</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
-<div class="card"><div class="icon c7">❤️</div><h3>Love & Relationships</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
-<div class="card"><div class="icon c8">📢</div><h3>Promo & Advertising</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
+<div class="wrap sec" id="ai">
+<div class="glass">
+<h2>🤖 OMNXY AI - مساعدك من المستقبل</h2>
+<p style="color:#cbd5ff">اسأله عن أي حاجة: أخبار، أفلام، بورصة، نصيحة، قصة...</p>
+<div class="chat" id="chat">🤖 أهلا بيك يا بطل 2200! أنا OMNXY AI. اسألني عن أي حاجة في العالم...</div>
+<div class="ai-box"><input id="q" placeholder="اكتب سؤالك هنا... مثلا: رشحلي فيلم"><button class="btn" onclick="ask()">اسأل AI</button></div>
 </div>
-<div class="stats"><div><b>+10K</b><span>Followers</span></div><div><b>8</b><span>Categories</span></div><div><b>+100</b><span>Clients</span></div><div><b>24/7</b><span>Support</span></div></div>
-</section>
+</div>
 
-<section id="services" class="services">
-<h2>Our Services</h2>
-<p class="sub">Professional services for brands & creators</p>
-<div class="service"><div><h3>🎬 Video Editing & Content</h3><p>Reels, TikTok, YouTube - Professional editing</p></div><b class="price">From $49</b></div>
-<div class="service"><div><h3>💻 Website Development</h3><p>Company websites & online stores</p></div><b class="price">From $199</b></div>
-<div class="service"><div><h3>🎨 Logo & Branding</h3><p>Complete visual identity</p></div><b class="price">From $79</b></div>
-<div class="service"><div><h3>📈 Marketing & Promotion</h3><p>Grow your account & sales</p></div><b class="price">From $99</b></div>
-</section>
+<div class="wrap sec" id="social">
+<h2>🌐 سوشيال OMNXY</h2><small>فيسبوك + انستجرام + تيك توك + تويتر في مكان واحد</small>
+<div class="feed" style="margin-top:15px">
+<div class="post"><b>👩‍🚀 نور من المريخ 🪐</b><p>أول يوم ليا في مدينة OMNXY الافتراضية! المكان هنا خيالي بجد، مين هيجي معايا؟</p>❤️ 2.3K 💬 412 🔁 مشاركة</div>
+<div class="post"><b>🤖 روبوت OMNXY</b><p>تحديث جديد: دلوقتي تقدر تتكلم مع الأرواح الرقمية وتسألهم عن المستقبل!</p>❤️ 5.1K 💬 890 🔁 مشاركة</div>
+<div class="post"><b>🎬 سينما 2200</b><p>فيلم "عودة الأرض" كسر كل الأرقام! شوفته ولا لسه؟</p>❤️ 8K 💬 1.2K 🔁 مشاركة</div>
+<div class="post"><b>🌍 صحيفة OMNXY</b><p>عاجل: أول مدينة طائرة في العالم هتتفتح في 2201!</p>❤️ 12K 💬 3K 🔁 مشاركة</div>
+</div>
+</div>
 
-<section id="contact" class="contact">
-<h2>Start Your Project</h2>
-<p class="sub">Contact OMNXY now - we reply fast!</p>
-<a href="https://www.tiktok.com/@omnxy">TikTok - @omnxy</a>
-<a href="https://www.instagram.com/omnxy">Instagram - @omnxy</a>
-<a class="wa" href="https://wa.me/201000000000">WhatsApp - Chat Now 💬</a>
-<a href="mailto:info@omnxy.com">info@omnxy.com</a>
-</section>
+<div class="wrap sec" id="news">
+<h2>📰 صحيفة OMNXY اليومية</h2><small>كل ما يشهده العالم الآن وفي 2200</small>
+<div class="grid" style="margin-top:15px">
+<div class="card"><img src="https://images.pexels.com/photos/7078913/pexels-photo-7078913.jpeg"><div><h3>🌍 مدن المستقبل بقت حقيقة</h3><p>مدن ذكية بطاقة شمسية، وروبوتات بتساعد البشر في كل حاجة.</p></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg"><div><h3>🤖 الذكاء الاصطناعي صديق الإنسان</h3><p>في 2200 الذكاء الاصطناعي مش بيهدد البشر، ده عايش معاهم وبيساعدهم.</p></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/39553626/pexels-photo-39553626.jpeg"><div><h3>👻 عالم الأرواح الرقمية</h3><p>علماء 2200 قدروا يحفظوا ذكريات البشر في عالم افتراضي آمن.</p></div></div>
+</div>
+</div>
 
-<footer>© 2026 OMNXY - All Rights Reserved<br>Privacy - Terms - Contact<br>OMNXY.COM - All The World In One Place</footer>
+<div class="wrap sec" id="cinema">
+<h2>🎬 سينما OMNXY</h2><small>أفلام • مسلسلات • كرتون • أنمي</small><br><br>
+<span class="pill">🎬 أفلام</span><span class="pill">📺 مسلسلات</span><span class="pill">🎭 كرتون</span><span class="pill">🔥 الأكثر مشاهدة</span>
+<div class="grid" style="margin-top:15px">
+<div class="card"><img src="https://images.pexels.com/photos/8412351/pexels-photo-8412351.jpeg"><div><h3>فيلم: عودة الأرض 2200</h3><p>خيال علمي • ⭐ 9.8 • شاهد الآن في العالم الافتراضي</p></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/8535599/pexels-photo-8535599.jpeg"><div><h3>مسلسل: أبطال المستقبل</h3><p>12 حلقة • دراما مستقبلية عن عائلة في 2200</p></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/8363121/pexels-photo-8363121.jpeg"><div><h3>كرتون: مغامرات نونو</h3><p>كرتون تعليمي للأطفال في مدينة OMNXY</p></div></div>
+</div>
+</div>
 
+<div class="wrap sec" id="stock">
+<div class="glass">
+<h2>📈 بورصة العالم 2200 - مباشر</h2><small>الأسعار بتتغير كل ثانية</small>
+<div id="stocks"></div>
+<p style="font-size:12px;color:#8ea0d6">* أسعار تجريبية للعرض في العالم الافتراضي</p>
+</div>
+</div>
+
+<div class="wrap sec" id="shop">
+<h2>🛒 متجر OMNXY الافتراضي</h2><small>اشتري من المستقبل</small>
+<div class="grid" style="margin-top:15px">
+<div class="card"><img src="https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg"><div><h3>سماعات 2200 - نظارة افتراضية</h3><p><b style="color:#00e5ff">$149</b></p><button class="btn" onclick="buy('سماعات 2200')">أضف للسلة</button></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/7439766/pexels-photo-7439766.jpeg"><div><h3>مصباح المستقبل الذكي</h3><p><b style="color:#00e5ff">$42</b></p><button class="btn" onclick="buy('مصباح المستقبل')">أضف للسلة</button></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/9869067/pexels-photo-9869067.jpeg"><div><h3>حقيبة رواد الفضاء</h3><p><b style="color:#00e5ff">$99</b></p><button class="btn" onclick="buy('حقيبة الفضاء')">أضف للسلة</button></div></div>
+</div>
+<p id="cart" style="margin-top:15px;font-weight:900">🛒 السلة: فارغة</p>
+</div>
+
+<div class="wrap sec">
+<div class="glass"><h2>🎲 منوعات 2200</h2><p id="fun">دوس على الزرار وشوف معلومة من المستقبل!</p><button class="btn" onclick="fun()">معلومة عشوائية من 2200</button></div>
+</div>
+
+<div class="wrap sec">
+<div class="glass"><h2>🏢 شركات OMNXY</h2><p>OMNXY للذكاء الاصطناعي • OMNXY للسينما • OMNXY للمتاجر • OMNXY للتعليم • OMNXY للفضاء<br><br>عايز تبني شركتك معانا في 2200؟ ابعتلنا!</p><input placeholder="اسم شركتك"><input placeholder="ايميلك"><button class="btn">قدم طلب انضمام</button></div>
+</div>
+
+<footer>© 2200 OMNXY - العالم الافتراضي • البشر + AI + الأرواح • صُنع في المستقبل</footer>
+
+<script>
+let cart=[];
+function buy(n){cart.push(n);document.getElementById('cart').innerText='🛒 السلة: '+cart.join(' + ')+' | إجمالي: $'+(cart.length*50)}
+function ask(){
+let q=document.getElementById('q').value; if(!q) return;
+let c=document.getElementById('chat');
+let ans='أكيد! في 2200، '+q+' بقى أسهل بكتير مع OMNXY AI. جرب تستكشف أقسام السينما والبورصة والمتجر، وهتلاقي كل حاجة!';
+if(q.includes('فيلم')) ans='رشحلك فيلم "عودة الأرض 2200" - تحفة! ⭐ 9.8';
+if(q.includes('بورصة')||q.includes('ذهب')) ans='الذهب طالع النهاردة! والبيتكوين مولع في 2200 🚀';
+if(q.includes('ازيك')||q.includes('عامل')) ans='أنا تمام في 2200! انت عامل ايه يا بطل المستقبل؟';
+c.innerHTML+='<br><br>🧑‍🚀 انت: '+q+'<br>🤖 OMNXY AI: '+ans;
+document.getElementById('q').value='';
+}
+let base={ 'ذهب': 2450, 'دولار': 48.5, 'بيتكوين': 185000, 'سهم OMNXY': 1250, 'سهم الفضاء': 890 };
+function renderStock(){
+let h='';
+for(let k in base){ let ch=(Math.random()*4-2).toFixed(2); let cls=ch>=0?'up':'down'; h+='<div class="stock"><span>'+k+'</span><span>'+(base[k]+Math.random()*10).toFixed(2)+' <span class="'+cls+'">'+ch+'%</span></span></div>'}
+document.getElementById('stocks').innerHTML=h;
+}
+renderStock(); setInterval(renderStock,3000);
+let facts=['في 2200 الناس بتسافر المريخ في 3 ساعات!','في 2200 الروبوتات بتطبخ أحلى أكل!','في 2200 المدارس في العالم الافتراضي!','في 2200 الأرواح الرقمية بتحكي قصص الماضي!','في 2200 كل البيوت بتطير!'];
+function fun(){document.getElementById('fun').innerText=facts[Math.floor(Math.random()*facts.length)]}
+</script>
 </body>
 </html>
