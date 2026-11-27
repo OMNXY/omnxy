@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OMNXY - All The World In One Place</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#050510;color:#fff}
+a{text-decoration:none;color:#fff}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#0a0a1f;position:sticky;top:0;z-index:10}
+.logo{font-size:24px;font-weight:900;letter-spacing:2px}
+.logo span{color:#a855f7}
+nav{display:none}
+@media(min-width:700px){nav{display:flex;gap:18px;font-size:13px;color:#ccc}}
+.btn-blue{background:#2563eb;padding:9px 16px;border-radius:20px;font-weight:bold;font-size:13px}
+.hero{text-align:center;padding:50px 16px 30px;background:radial-gradient(circle at 50% 0%,#4c1d95 0%,#1e1b4b 45%,#050510 100%)}
+.hero h1{font-size:52px;font-weight:900;letter-spacing:6px;background:linear-gradient(90deg,#818cf8,#c084fc,#f472b6);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero .tag{font-size:12px;letter-spacing:3px;color:#ddd;margin:6px 0 14px}
+.hero p{color:#c7c7e0;font-size:14px;line-height:1.6;max-width:600px;margin:0 auto}
+.hero-btns{margin-top:20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn-purple{background:#7c3aed;padding:12px 22px;border-radius:25px;font-weight:bold;font-size:14px}
+.btn-dark{background:#111827;border:1px solid #333;padding:12px 22px;border-radius:25px;font-size:14px}
+.search{max-width:600px;margin:22px auto 0;background:#111827;border:1px solid #333;border-radius:30px;padding:10px 16px;display:flex;align-items:center;gap:8px}
+.search input{flex:1;background:transparent;border:0;outline:0;color:#fff;font-size:14px}
+.search span{font-size:13px;color:#999}
+section{padding:30px 16px;max-width:1000px;margin:auto}
+section h2{text-align:center;font-size:24px}
+section p.sub{text-align:center;color:#999;font-size:13px;margin:8px 0 20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr 1fr}}
+.card{background:#0f0f22;border:1px solid #222244;border-radius:16px;padding:18px 12px;text-align:center;transition:0.2s}
+.card:hover{border-color:#7c3aed;transform:translateY(-3px)}
+.icon{width:52px;height:52px;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:26px}
+.c1{background:#312e81}.c2{background:#0e7490}.c3{background:#14532d}.c4{background:#7c2d12}.c5{background:#831843}.c6{background:#1e40af}.c7{background:#9f1239}.c8{background:#713f12}
+.card h3{font-size:14px;margin-bottom:8px}
+.socials{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
+.socials b{font-size:10px;background:#1f1f3a;padding:4px 7px;border-radius:10px;color:#bbb}
+.stats{display:flex;justify-content:space-around;background:linear-gradient(90deg,#1e1b4b,#312e81);border-radius:16px;padding:20px 10px;margin-top:10px;text-align:center}
+.stats b{font-size:22px;display:block}
+.stats span{font-size:11px;color:#bbb}
+.services{margin-top:20px}
+.service{background:#0f0f22;border:1px solid #222244;border-radius:16px;padding:16px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
+.service p{font-size:12px;color:#aaa;margin-top:4px}
+.price{color:#a78bfa;font-weight:900}
+.contact{text-align:center}
+.contact a{display:block;background:#fff;color:#000;padding:15px;border-radius:14px;font-weight:900;margin:10px 0}
+.contact a.wa{background:#25D366;color:#fff}
+footer{text-align:center;color:#666;font-size:12px;padding:20px;line-height:1.7}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">O<span>MNXY</span></div>
+<nav><a href="#">Home</a><a href="#cat">Categories</a><a href="#services">Services</a><a href="#">About</a><a href="#contact">Contact</a></nav>
+<a class="btn-blue" href="#contact">Request Service</a>
+</header>
+
+<div class="hero">
+<h1>OMNXY</h1>
+<div class="tag">— ALL THE WORLD IN ONE PLACE —</div>
+<p>Your unified global media hub for news, AI, business, education, music, kids, relationships, and advertising. Stay informed, inspired, and connected across all platforms.</p>
+<div class="hero-btns"><a class="btn-purple" href="#cat">Explore Now ↗</a><a class="btn-dark" href="#services">Learn More</a></div>
+<div class="search"><span>🔍</span><input placeholder="Search topics, videos, media..."><span>Search</span></div>
+</div>
+
+<section id="cat">
+<h2>Explore Categories</h2>
+<p class="sub">Discover content across our 8 core categories — follow us on your favorite platforms</p>
+<div class="grid">
+<div class="card"><div class="icon c1">🌍</div><h3>World News</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
+<div class="card"><div class="icon c2">🤖</div><h3>AI</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
+<div class="card"><div class="icon c3">💼</div><h3>Business & Marketing</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
+<div class="card"><div class="icon c4">📚</div><h3>Education</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
+<div class="card"><div class="icon c5">🎵</div><h3>Music</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
+<div class="card"><div class="icon c6">👶</div><h3>Kids</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
+<div class="card"><div class="icon c7">❤️</div><h3>Love & Relationships</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
+<div class="card"><div class="icon c8">📢</div><h3>Promo & Advertising</h3><div class="socials"><b>TikTok</b><b>YouTube</b><b>Instagram</b><b>Facebook</b></div></div>
+</div>
+<div class="stats"><div><b>+10K</b><span>Followers</span></div><div><b>8</b><span>Categories</span></div><div><b>+100</b><span>Clients</span></div><div><b>24/7</b><span>Support</span></div></div>
+</section>
+
+<section id="services" class="services">
+<h2>Our Services</h2>
+<p class="sub">Professional services for brands & creators</p>
+<div class="service"><div><h3>🎬 Video Editing & Content</h3><p>Reels, TikTok, YouTube - Professional editing</p></div><b class="price">From $49</b></div>
+<div class="service"><div><h3>💻 Website Development</h3><p>Company websites & online stores</p></div><b class="price">From $199</b></div>
+<div class="service"><div><h3>🎨 Logo & Branding</h3><p>Complete visual identity</p></div><b class="price">From $79</b></div>
+<div class="service"><div><h3>📈 Marketing & Promotion</h3><p>Grow your account & sales</p></div><b class="price">From $99</b></div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Start Your Project</h2>
+<p class="sub">Contact OMNXY now - we reply fast!</p>
+<a href="https://www.tiktok.com/@omnxy">TikTok - @omnxy</a>
+<a href="https://www.instagram.com/omnxy">Instagram - @omnxy</a>
+<a class="wa" href="https://wa.me/201000000000">WhatsApp - Chat Now 💬</a>
+<a href="mailto:info@omnxy.com">info@omnxy.com</a>
+</section>
+
+<footer>© 2026 OMNXY - All Rights Reserved<br>Privacy - Terms - Contact<br>OMNXY.COM - All The World In One Place</footer>
+
+</body>
+</html>
